@@ -1,6 +1,6 @@
 <?php
 
-namespace PHP28;
+namespace PHP28\models;
 
 
 class DB {

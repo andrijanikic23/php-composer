@@ -1,12 +1,9 @@
 <?php
 
-use PHP28\User;
-use PHP28\DB;
+use PHP28\controllers\UserController;
 
 require_once "vendor/autoload.php";
 
-$user = new User();
-$user->test();
+$userController = New UserController();
 
 
-$db = new DB();
