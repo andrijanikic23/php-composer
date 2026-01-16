@@ -1,0 +1,15 @@
+{
+    "name": "andrija/php-composer",
+    "autoload": {
+        "psr-4": {
+            "PHP28\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "andrijanikic23",
+            "email": "andrijanikic001@gmail.com"
+        }
+    ],
+    "require": {}
+}
