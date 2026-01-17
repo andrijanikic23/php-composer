@@ -21,4 +21,18 @@ class User extends DB
 
         return $stmt->fetch();
     }
+
+    public function newUser(array $data): string
+    {
+        $hashedPassword = password_hash($data['password'], PASSWORD_BCRYPT);
+
+        $stmt = $this->connection->prepare("INSERT INTO users (username, password) VALUES(:username, :password)");
+
+        $stmt->execute([
+           ":username" => $data['username'],
+           ":password" => $hashedPassword
+        ]);
+
+        return "Uspešno ste se registrovali!";
+    }
 }

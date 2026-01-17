@@ -103,7 +103,7 @@ require_once "vendor/autoload.php";
 
     <div class="form-group">
         <label>Username</label>
-        <input type="text" name="username" placeholder="Enter your email" required>
+        <input type="text" name="username" placeholder="Enter your username" required>
     </div>
 
     <div class="form-group">
@@ -114,7 +114,7 @@ require_once "vendor/autoload.php";
     <button class="login-btn">Sign In</button>
 
     <div class="extra">
-        <p>Don't have an account? <a href="#">Register</a></p>
+        <p>Don't have an account? <a href="register.php">Register</a></p>
     </div>
 </form>
 
